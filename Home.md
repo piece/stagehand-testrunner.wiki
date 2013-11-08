@@ -43,7 +43,7 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 * [Stagehand_ComponentFactory](http://piece-framework.com/projects/show/stagehand-componentfactory) 1.0.0 or greater
 * [Symfony Yaml](http://symfony.com/doc/current/components/yaml.html) 2.0.0 or greater
 * (optional) [CakePHP](http://cakephp.org/) 1.3 or 1.2
-* (optional) [CIUnit]"(http://www.knollet.com/foostack/) v0.17
+* (optional) [CIUnit](http://www.knollet.com/foostack/) v0.17
 * (optional) [PHPSpec](http://www.phpspec.net/) 1.3.0beta
 * (optional) [PHPUnit](https://github.com/sebastianbergmann/phpunit) 3.6.0 or greater
 * (optional) [SimpleTest](http://simpletest.org/) 1.0.1 or greater

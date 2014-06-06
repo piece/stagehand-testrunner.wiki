@@ -1,6 +1,8 @@
 ## Stagehand_TestRunner - A continuous test runner for CLI
 
-[![Total Downloads](https://poser.pugx.org/piece/stagehand-testrunner/downloads.png)](https://packagist.org/packages/piece/stagehand-testrunner) [![Latest Stable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/stable.png)](https://packagist.org/packages/piece/stagehand-testrunner) [![Latest Unstable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/unstable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
+[![Total Downloads](https://poser.pugx.org/piece/stagehand-testrunner/downloads.png)](https://packagist.org/packages/piece/stagehand-testrunner)
+[![Latest Stable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/stable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
+[![Latest Unstable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/unstable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
 
 Stagehand_TestRunner is a continuous test runner to run unit tests in CLI.
 
@@ -24,15 +26,15 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 * Specifies the test file pattern.
 * Uses a YAML-based configuration file.
 * Runs the phpunit command via the testrunner command.
-* Supports [CakePHP](http://cakephp.org/), [CIUnit](http://www.knollet.com/foostack/), [PHPSpec](http://www.phpspec.net/), [PHPUnit](https://github.com/sebastianbergmann/phpunit), and [SimpleTest](http://simpletest.org/).
+* Supports [PHPUnit](https://github.com/sebastianbergmann/phpunit).
 
 ### Requirements
 
-* PHP 5.3.2 or greater
+* PHP 5.3.3 or greater
 * [pcre](http://www.php.net/manual/en/book.pcre.php)
 * [SPL](http://www.php.net/manual/en/book.spl.php)
-* (optional) [dom](http://www.php.net/manual/en/book.dom.php)
-* (optional) [mbstring](http://www.php.net/manual/en/book.mbstring.php)
+* [dom](http://www.php.net/manual/en/book.dom.php)
+* [mbstring](http://www.php.net/manual/en/book.mbstring.php)
 * [Symfony ClassLoader](http://symfony.com/doc/current/components/class_loader.html) 2.0.0 or greater
 * [Symfony Config](http://symfony.com/doc/current/components/config/index.html) 2.0.0 or greater
 * [Symfony Console](http://symfony.com/doc/current/components/console.html) 2.0.0 or greater
@@ -42,29 +44,24 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 * [Stagehand_AlterationMonitor](http://piece-framework.com/projects/show/stagehand-alterationmonitor) 2.0.1 or greater
 * [Stagehand_ComponentFactory](http://piece-framework.com/projects/show/stagehand-componentfactory) 1.0.0 or greater
 * [Symfony Yaml](http://symfony.com/doc/current/components/yaml.html) 2.0.0 or greater
-* (optional) [CakePHP](http://cakephp.org/) 1.3 or 1.2
-* (optional) [CIUnit](http://www.knollet.com/foostack/) v0.17
-* (optional) [PHPSpec](http://www.phpspec.net/) 1.3.0beta
-* (optional) [PHPUnit](https://github.com/sebastianbergmann/phpunit) 3.6.0 or greater
-* (optional) [SimpleTest](http://simpletest.org/) 1.0.1 or greater
+* (optional) [PHPUnit](http://phpunit.de/) 3.7.0 or greater
 * (optional) [Growl for Windows](http://www.growlforwindows.com/gfw/) (Windows), [Growl](http://growl.info/) (Mac OS X), the **libnotify-bin** package (in Ubuntu)
 
 ### Installation
 
 | **Package** | **Version** | **Stability** | **Release Date** | **License** | |
 |-------------------|-----------|--------|------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| **Stagehand_TestRunner** | **3.6.2** | stable | 2013-11-01 | [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) | [Release Notes](https://github.com/piece/stagehand-testrunner/releases/tag/v3.6.2) |
+| **Stagehand_TestRunner** | **4.0.0** | stable | 2014-06-06 | [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) | [Release Notes](https://github.com/piece/stagehand-testrunner/releases/tag/v4.0.0) |
+| Stagehand_TestRunner | 3.6.2 | stable | 2013-11-01 | [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) | [Release Notes](https://github.com/piece/stagehand-testrunner/releases/tag/v3.6.2) |
 
-Stagehand_TestRunner can be installed using [Composer](http://getcomposer.org/) or [PEAR](http://pear.php.net/). The following sections explain how to install Stagehand_TestRunner.
-
-#### Composer
+Stagehand_TestRunner can be installed using [Composer](http://getcomposer.org/).
 
 First, add the dependency to **piece/stagehand-testrunner** into your **composer.json** file as the following:
 
 ```json
 {
     "require-dev": {
-        "piece/stagehand-testrunner": ">=3.6.2"
+        "piece/stagehand-testrunner": "~4.0"
     }
 }
 ```
@@ -73,13 +70,6 @@ Second, update your dependencies as the following:
 
 ```console
 composer update piece/stagehand-testrunner
-```
-
-#### PEAR
-
-```console
-pear config-set auto_discover 1
-pear install pear.piece-framework.com/Stagehand_TestRunner
 ```
 
 ### Documentation
@@ -104,7 +94,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ### Copyright
 
-Copyright (c) 2005-2013 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
+Copyright (c) 2005-2014 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
 
 ### License
 

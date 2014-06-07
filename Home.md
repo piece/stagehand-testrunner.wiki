@@ -72,6 +72,12 @@ Second, update your dependencies as the following:
 composer update piece/stagehand-testrunner
 ```
 
+Finally, compile Stagehand_TestRunner for your environment as the following:
+
+```console
+vendor/bin/testrunner compile
+```
+
 ### Documentation
 
 * [Release Notes](https://github.com/piece/stagehand-testrunner/releases)

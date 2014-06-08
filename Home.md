@@ -49,11 +49,6 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 
 ### Installation
 
-| **Package** | **Version** | **Stability** | **Release Date** | **License** | |
-|-------------------|-----------|--------|------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| **Stagehand_TestRunner** | **4.0.0** | stable | 2014-06-06 | [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) | [Release Notes](https://github.com/piece/stagehand-testrunner/releases/tag/v4.0.0) |
-| Stagehand_TestRunner | 3.6.2 | stable | 2013-11-01 | [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) | [Release Notes](https://github.com/piece/stagehand-testrunner/releases/tag/v3.6.2) |
-
 Stagehand_TestRunner can be installed using [Composer](http://getcomposer.org/).
 
 First, add the dependency to **piece/stagehand-testrunner** into your **composer.json** file as the following:

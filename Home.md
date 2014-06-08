@@ -1,4 +1,6 @@
-## Stagehand_TestRunner - A continuous test runner for CLI
+# Stagehand_TestRunner
+
+A continuous test runner for CLI
 
 [![Total Downloads](https://poser.pugx.org/piece/stagehand-testrunner/downloads.png)](https://packagist.org/packages/piece/stagehand-testrunner)
 [![Latest Stable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/stable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
@@ -10,7 +12,7 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 
 ![Continuous Testing and Notification](https://github.com/piece/stagehand-testrunner/wiki/images/continuous_testing_and_notification_800.png)
 
-### Features
+## Features
 
 * Runs tests when a file is saved. (**Continuous Testing**)
 * Runs tests in the specified directory.
@@ -28,7 +30,7 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 * Runs the phpunit command via the testrunner command.
 * Supports [PHPUnit](https://github.com/sebastianbergmann/phpunit).
 
-### Requirements
+## Requirements
 
 * PHP 5.3.3 or greater
 * [pcre](http://www.php.net/manual/en/book.pcre.php)
@@ -47,7 +49,7 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 * (optional) [PHPUnit](http://phpunit.de/) 3.7.0 or greater
 * (optional) [Growl for Windows](http://www.growlforwindows.com/gfw/) (Windows), [Growl](http://growl.info/) (Mac OS X), the **libnotify-bin** package (in Ubuntu)
 
-### Installation
+## Installation
 
 Stagehand_TestRunner can be installed using [Composer](http://getcomposer.org/).
 
@@ -73,30 +75,30 @@ Finally, compile Stagehand_TestRunner for your environment as the following:
 vendor/bin/testrunner compile
 ```
 
-### Documentation
+## Documentation
 
 * [Release Notes](https://github.com/piece/stagehand-testrunner/releases)
 
-### Source
+## Source
 
-#### Browse Source Code
+### Browse Source Code
 
 [Browse Source Code](https://github.com/piece/stagehand-testrunner)
 
-#### Git Access
+### Git Access
 
 ```console
 git clone https://github.com/piece/stagehand-testrunner.git
 ```
 
-### Support
+## Support
 
 If you find a bug or have a question, or want to request a feature, create an issue or pull request for it on [Issues](https://github.com/piece/stagehand-testrunner/issues).
 
-### Copyright
+## Copyright
 
 Copyright (c) 2005-2014 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
 
-### License
+## License
 
 [The BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause)

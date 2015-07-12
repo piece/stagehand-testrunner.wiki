@@ -6,7 +6,7 @@ A continuous test runner for CLI
 [![Latest Stable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/stable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
 [![Latest Unstable Version](https://poser.pugx.org/piece/stagehand-testrunner/v/unstable.png)](https://packagist.org/packages/piece/stagehand-testrunner)
 
-Stagehand_TestRunner is a continuous test runner to run unit tests in CLI.
+`Stagehand_TestRunner` is a continuous test runner to run unit tests in CLI.
 
 It makes unit testing in a local environment much easier and comfortable. Additionally it can easily be integrated with a continuous integration server like [Jenkins](http://jenkins-ci.org/). It has been designed for integration into Integrated Development Environments (IDEs), a developer can create an extension like [MakeGood](http://piece-framework.com/projects/makegood).
 
@@ -51,25 +51,23 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 
 ## Installation
 
-Stagehand_TestRunner can be installed using [Composer](http://getcomposer.org/).
+`Stagehand_TestRunner` can be installed using [Composer](http://getcomposer.org/).
 
-First, add the dependency to **piece/stagehand-testrunner** into your **composer.json** file as the following:
+First, add the dependency to `piece/stagehand-testrunner` into your `composer.json` file as the following:
 
-```json
-{
-    "require-dev": {
-        "piece/stagehand-testrunner": "~4.0"
-    }
-}
+Stable version:
+
+```
+composer require piece/stagehand-testrunner "4.1.*"
 ```
 
-Second, update your dependencies as the following:
+Development version:
 
-```console
-composer update piece/stagehand-testrunner
+```
+composer require piece/stagehand-testrunner "~4.2@dev"
 ```
 
-Finally, compile Stagehand_TestRunner for your environment as the following:
+Second, compile `Stagehand_TestRunner` for your environment as the following:
 
 ```console
 vendor/bin/testrunner compile
@@ -97,7 +95,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2005-2014 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
+Copyright (c) 2005-2015 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
 
 ## License
 

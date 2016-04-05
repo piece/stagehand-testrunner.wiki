@@ -55,16 +55,16 @@ It makes unit testing in a local environment much easier and comfortable. Additi
 
 First, add the dependency to `piece/stagehand-testrunner` into your `composer.json` file as the following:
 
-Stable version:
+**Stable version**:
 
 ```
-composer require piece/stagehand-testrunner "4.1.*"
+composer require piece/stagehand-testrunner "4.2.*"
 ```
 
-Development version:
+**Development version**:
 
 ```
-composer require piece/stagehand-testrunner "~4.2@dev"
+composer require piece/stagehand-testrunner "~4.3@dev"
 ```
 
 Second, compile `Stagehand_TestRunner` for your environment as the following:
@@ -95,7 +95,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2005-2015 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
+Copyright (c) 2005-2016 KUBO Atsuhiro and [contributors](https://github.com/piece/stagehand-testrunner/wiki/Contributors), All rights reserved.
 
 ## License
 
